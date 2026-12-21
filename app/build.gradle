@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'kos.mirror'
+    compileSdk 34
+    defaultConfig { applicationId 'kos.mirror'; minSdk 26; targetSdk 34; versionCode 10; versionName '10' }
+}
